@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="Number" placeholder=" Enter your number " id="value1">
+    <br><br>
+    <input type="Number" placeholder=" Enter your number " id="value2">
+    <br><br>
+    <button onclick="clac()"> submit </button>
+    <script>
+         function clac(){
+            var value1 = document.getElementById('value1').value
+            var value2 = document.getElementById('value2').value
+
+             console.log(value1)
+             console.log(value2)
+
+             console.log(typeof value1)
+             console.log(typeof value2)
+
+             //string to number convert
+            //  console.log(typeof + value1)  method 1
+            //  console.log(typeof + value2)
+
+            value1 = Number(value1) // method 2 
+            value2 = Number(value2)
+
+            console.log(typeof value1)
+            console.log(typeof value2)
+            console.log((value1+value2).toFixed(2))
+
+
+            //   var  maxresult
+            //   if(value1 > value2){
+            //     maxresult = `maximum value is a ${value1}`
+            //     document.getElementById('ack').innerHTML = maxresult
+            //   }
+            //   else{
+            //       maxresult = `maximum value is b ${value2}`
+            //     document.getElementById('ack').innerHTML = maxresult
+            //   }
+
+            //       var maxResult
+
+            // if(value1 > value2){
+            //     maxResult =`maximum value1 is ${value1}`
+            //     document.getElementById('ack').innerHTML = maxResult
+            // }
+            // else{
+            //     maxResult = `maximum value2  is ${value2}`
+            //      document.getElementById('ack').innerHTML = maxResult
+            // }
+
+
+            
+            var maxresult
+            if(value1 > value2){
+                maxresult = `maximum value is a ${value1}`
+            }
+            else{
+                maxresult = `maximum value is b ${value2}`
+            }
+            document.getElementById('ack').innerHTML = maxresult
+         
+         }
+    </script>
+</body>
+</html>
